@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎉 З днем народження! 🎂</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header class="header">
+        <h1 class="title">🎉 З днем народження! 🎂</h1>
+         <button class="add-photo-btn">➕ Додати фото</button>
+    </header>
+    <main>
+        <ul class="list"></ul>
+    </main>
+    <div class="backdrop hidden">
+        <div class="modal ">
+            <button class="close-btn">×</button>
+            <img class="modal-img" src="" alt="">
+        </div>
+    </div>
+<div class="backdrop1 hidden">
+    <div class="modal form-modal">
+        <button class="close-btn1">×</button>
+
+        <form class="photo-form">
+            <h2>Додати фото</h2>
+            <input type="url" class="input" placeholder="Посилання на фото 1" name="preview" required>
+            <input type="url" class="input" placeholder="Посилання на фото 2" name="original" required>
+            <textarea class="input textarea" placeholder="Підпис до фото" name="description"></textarea>
+            <button type="submit" class="submit-btn">Додати</button>
+        </form>
+    </div>
+</div>
+    <script type="module" src="./src/gallery.js"></script>
+  </body>
+</html>
